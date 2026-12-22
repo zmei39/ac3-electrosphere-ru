@@ -1,4 +1,5 @@
 # Ace Combat 3: Electrosphere - Русификатор (v1.1)
+[![Telegram](https://img.shields.io/badge/Telegram-zmei39__ru-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/zmei39_ru)
 
 Полная русская локализация японской двухдисковой версии **Ace Combat 3: Electrosphere** (`SLPS-02020` / `SLPS-02021`), адаптированная под нативный ПК-порт и ремастер **[AC3 Remix 0.2.3 (45e1c70)](https://github.com/i5han/ac3-remix)** (от [i5han](https://github.com/i5han)), а также совместимая с эмуляторами PlayStation 1 (**DuckStation** и др.).
 
